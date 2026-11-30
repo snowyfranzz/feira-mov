@@ -7,7 +7,7 @@ Marketplace B2B e U2B para a venda e compra de produtos de agronegócios locais.
 - Todo o contato entre os vendedores e compradores é facilitado pelas interfaces do site, garantindo a facilidade para ambos os grupos.
 
 ## Tecnologias Utilizadas
-- Figma - Design
+- Figma - Prototipação
 - HTML5
 - CSS
 - JavaScript
@@ -25,6 +25,4 @@ Gustavo Figueiredo
 Lorenza Vitoriano
 
 ## Status do Projeto
-**Em desenvolvimento** -
-> [!IMPORTANT]
-> Primeira versão estimada para: 30 de novembro, 2026
+**Primeiro MVP Publicado** - Completo dia 27 de novembro, 2026.
